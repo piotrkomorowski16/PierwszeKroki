@@ -1,0 +1,2 @@
+# PierwszeKroki
+Nauka Podstaw GIT
